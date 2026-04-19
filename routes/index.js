@@ -24,7 +24,7 @@ router.get('/logout', function (req, res) {
     host: req.get('host'),
     pathname: req.baseUrl
   });
-  res.redirect(`https://${config.auth0Domain}/v2/logout?returnTo=${returnToUrl}`);
+  res.redirect(`https://${config.auth0Domain}/v2/logout?client_id=${config.client_id}&returnTo=${returnToUrl}`);
 });
 
 router.get('/failure', function (req, res) {
